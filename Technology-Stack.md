@@ -69,6 +69,10 @@ Hibernate is also an implementation of the Java Persistence API (JPA) specificat
 
 
 ### Heroku
+<p>
+<img src="https://github.com/NipunDharmarathne/co225-project-group16/blob/main/wiki/heroku-logo-salesforce-heroku.jpg"
+      width="300px" height="250px">
+</p>
 Heroku is a container-based cloud Platform as a Service(PaaS) environment and also provides elegant, flexible and easy hosting and managing mechanisms for the system in the cloud. Heroku is fully managed, giving developers the freedom to focus on their core product without the distraction of maintaining servers, hardware, or infrastructure.
 
 [reference - What is Heroku?](https://www.heroku.com/about)
