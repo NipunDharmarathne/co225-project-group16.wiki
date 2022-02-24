@@ -27,6 +27,9 @@ A REST API (also known as RESTful API) is an application programming interface (
 
 
 ### Android Studio
+<p>
+<img src="https://github.com/NipunDharmarathne/co225-project-group16/blob/main/wiki/home%20background.png">
+</p>
 Android Studio is the official Integrated Development Environment (IDE) for Android app development, based on IntelliJ IDEA. Android Studio offers even more features which enhance the productivity such as
 - A fast and feature-rich emulator
 - A unified environment where you can develop for all Android devices
